@@ -11,6 +11,6 @@ def find_distance(instructions):
 
     print(dist)
 
-with open("d2.txt") as f:
+with open("input.txt") as f:
     instructions = f.readline()
     find_distance(instructions)

@@ -27,7 +27,7 @@ def count_squares_anchored_at(row, col, matrix, side_length):
     return squares
 
 def solve():
-    matrix = parse_input("d3.txt")
+    matrix = parse_input("input.txt")
     ans = 0
     for row in range(len(matrix)):
         for col, letter in enumerate(matrix[row]):

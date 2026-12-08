@@ -28,7 +28,7 @@ def generate_furthest_str(letter):
     # print(default[:default.find(letter):-1])
     return default[default.find(letter)::-1] + default[:default.find(letter):-1]
 
-with open("d2.txt") as f:
+with open("input.txt") as f:
     instructions = f.readline()
     print(instructions)
     max_distance(instructions)

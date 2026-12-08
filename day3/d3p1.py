@@ -22,7 +22,7 @@ def is_square(row, col, matrix, side_length):
     return True
 
 def solve():
-    matrix = parse_input("d3.txt")
+    matrix = parse_input("input.txt")
     ans = 0
     for row in range(len(matrix)):
         for col, letter in enumerate(matrix[row]):

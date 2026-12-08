@@ -1,6 +1,6 @@
 def parse_barcode():
     barcodes = []
-    with open("d4.txt") as file:
+    with open("input.txt") as file:
         for line in file:
             barcodes.append(line.strip())
     return "".join(barcodes)

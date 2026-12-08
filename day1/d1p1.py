@@ -17,7 +17,7 @@ def solve(nums: List[int]):
         ans *= l[i][1]
     print(ans)
 
-with open("d1p1.txt") as f:
+with open("input.txt") as f:
     nums = []
     for line in f:
         nums.append(int(line.strip()))

@@ -104,7 +104,7 @@ def str_to_button(s):
         return Append(int(s))    
 
 def solve():
-    with open("d5.txt") as file:
+    with open("input.txt") as file:
         line = file.readline().strip()
         button_strs = line.split(" ")
 
